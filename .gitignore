@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+inventario.db
+test_inventario.db
